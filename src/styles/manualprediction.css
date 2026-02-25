@@ -1,0 +1,101 @@
+/* ===============================
+   MANUAL AI SCANNER BOX
+================================ */
+
+.manual-box {
+  margin: 30px auto;
+  max-width: 720px;
+
+  background: rgba(10,15,35,0.7);
+  border: 1px solid rgba(0,255,170,0.25);
+
+  padding: 24px;
+  border-radius: 18px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 0 25px rgba(0,255,170,0.15),
+    0 10px 30px rgba(0,0,0,0.4);
+
+  transition: 0.3s;
+}
+
+.manual-box:hover {
+  box-shadow:
+    0 0 35px rgba(0,255,170,0.25),
+    0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* ===============================
+   TEXTAREA (AI INPUT)
+================================ */
+
+.manual-box textarea {
+  width: 100%;
+  height: 130px;
+
+  padding: 14px;
+  margin-top: 12px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(0,255,170,0.35);
+
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+
+  font-size: 15px;
+  resize: none;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.manual-box textarea:focus {
+  border-color: #00ffaa;
+  box-shadow: 0 0 15px rgba(0,255,170,0.4);
+}
+
+/* ===============================
+   AI BUTTON
+================================ */
+
+.manual-box button {
+  margin-top: 14px;
+  padding: 10px 18px;
+
+  background: linear-gradient(90deg,#00ffaa,#00aaff);
+  border: none;
+
+  color: #000;
+  font-weight: 600;
+
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.manual-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(0,255,170,0.6);
+}
+
+/* ===============================
+   RESULT BOX
+================================ */
+
+.result-box {
+  margin-top: 18px;
+  padding: 14px;
+
+  background: rgba(0,0,0,0.5);
+  border: 1px solid rgba(0,255,170,0.25);
+
+  border-radius: 12px;
+  color: #fff;
+
+  text-align: center;
+
+  box-shadow: 0 0 12px rgba(0,255,170,0.15);
+}

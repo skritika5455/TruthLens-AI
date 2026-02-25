@@ -1,0 +1,196 @@
+/* ===============================
+   PAGE
+================================ */
+.category-page {
+  padding: 28px;
+  color: #e2e8f0;
+}
+
+/* ===============================
+   CATEGORY GRID
+================================ */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* ===============================
+   CATEGORY CARD (CYBER STYLE)
+================================ */
+.category-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  min-height: 230px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  border: 1px solid rgba(0,255,170,0.25);
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(10px);
+}
+
+/* IMAGE */
+.category-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+/* OVERLAY */
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0.25)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+}
+
+/* TEXT */
+.category-overlay h2 {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 12px;
+  text-shadow: 0 0 8px rgba(0,255,170,0.5);
+}
+
+/* BUTTON */
+.category-overlay button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg,#00ffaa,#00aaff);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-overlay button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,255,170,0.6);
+}
+
+/* HOVER EFFECT */
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 0 25px rgba(0,255,170,0.35),
+    0 10px 25px rgba(0,0,0,0.4);
+}
+
+.category-card:hover .category-img {
+  transform: scale(1.08);
+}
+
+/* ===============================
+   NEWS SECTION
+================================ */
+.news-section {
+  margin-top: 50px;
+}
+
+.news-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.news-header h2 {
+  font-size: 26px;
+  color: #00ffaa;
+  text-shadow: 0 0 10px rgba(0,255,170,0.5);
+}
+
+/* BACK BUTTON */
+.back-btn {
+  border: none;
+  background: transparent;
+  color: #00ffaa;
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  transform: translateX(-4px);
+  text-shadow: 0 0 10px #00ffaa;
+}
+
+/* ===============================
+   NEWS GRID
+================================ */
+.news-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+/* NEWS CARD */
+.news-box {
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,170,0.2);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.35s;
+  backdrop-filter: blur(10px);
+}
+
+.news-box:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 20px rgba(0,255,170,0.3);
+}
+
+.news-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.news-content {
+  padding: 14px;
+}
+
+.news-content h3 {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.news-meta {
+  font-size: 12px;
+  opacity: 0.75;
+  color: #00ffaa;
+}
+
+/* ===============================
+   LOADING SKELETON
+================================ */
+.skeleton-card {
+  height: 260px;
+  border-radius: 14px;
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0.04),
+    rgba(255,255,255,0.12),
+    rgba(255,255,255,0.04)
+  );
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -300px 0; }
+  100% { background-position: 300px 0; }
+}

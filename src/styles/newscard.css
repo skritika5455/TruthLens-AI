@@ -1,0 +1,218 @@
+/* ===============================
+   AI NEWS CARD — CYBER STYLE
+================================ */
+
+.news-card {
+  position: relative;
+  overflow: hidden;
+
+  background: rgba(10,15,30,0.75);
+  border: 1px solid rgba(0,255,170,0.2);
+  border-radius: 18px;
+
+  padding: 15px;
+  color: #fff;
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.35s;
+  box-shadow: 0 0 18px rgba(0,255,170,0.15);
+}
+
+/* HOVER */
+.news-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow:
+    0 0 30px rgba(0,255,170,0.35);
+}
+
+/* ===============================
+   AI SCAN ANIMATION
+================================ */
+
+.news-card::after {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: 0;
+  width: 100%;
+  height: 220%;
+
+  background: linear-gradient(
+    transparent,
+    rgba(0,255,170,0.12),
+    transparent
+  );
+
+  animation: scan 3.5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes scan {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(100%); }
+}
+
+/* ===============================
+   IMAGE
+================================ */
+
+.news-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* ===============================
+   AI BADGE
+================================ */
+
+.ai-badge {
+  display: inline-block;
+  background: linear-gradient(90deg,#00ffaa,#00aaff);
+  color: black;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.news-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.desc {
+  color: #cbd5e1;
+  margin-bottom: 8px;
+}
+
+.source {
+  font-weight: 600;
+  color: #00ffaa;
+  margin-bottom: 10px;
+}
+
+/* LINK */
+.news-card a {
+  color: #00aaff;
+  text-decoration: none;
+}
+
+.news-card a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   AI RESULT BADGE
+================================ */
+
+.badge {
+  background: rgba(0,0,0,0.45);
+  border: 1px solid rgba(0,255,170,0.25);
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   CONFIDENCE BAR
+================================ */
+
+.confidence,
+.ai-confidence {
+  height: 8px;
+  background: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.confidence-fill,
+.ai-fill {
+  height: 100%;
+  background: linear-gradient(90deg,#00ffaa,#00aaff);
+  border-radius: 20px;
+}
+
+/* ===============================
+   VOICE CONTROLS
+================================ */
+
+.voice-controls {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.voice-controls button {
+  background: rgba(0,255,170,0.1);
+  border: 1px solid rgba(0,255,170,0.35);
+  color: #00ffaa;
+
+  padding: 6px 12px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.voice-controls button:hover {
+  background: #00ffaa;
+  color: black;
+  box-shadow: 0 0 12px rgba(0,255,170,0.6);
+}
+
+/* ===============================
+   LOADING CARD
+================================ */
+
+.news-card.loading {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-loader {
+  color: #00ffaa;
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ===============================
+   SKELETON LOADER
+================================ */
+
+.skeleton-card {
+  height: 300px;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    90deg,
+    #0f172a 25%,
+    #1e293b 50%,
+    #0f172a 75%
+  );
+
+  background-size: 400% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}

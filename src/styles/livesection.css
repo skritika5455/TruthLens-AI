@@ -1,0 +1,173 @@
+/* ================================
+   LIVE NEWS SECTION — CYBER AI FEED
+================================ */
+
+.live-section {
+  width: 100%;
+  padding: 50px 40px;
+  margin-top: 30px;
+
+  background: rgba(10,15,35,0.65);
+  border-radius: 24px;
+  border: 1px solid rgba(0,255,170,0.2);
+
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 0 40px rgba(0,255,170,0.12),
+    0 15px 45px rgba(0,0,0,0.4);
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* CYBER GLOW BACKGROUND */
+.live-section::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: -100px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(
+    circle,
+    rgba(0,255,170,0.25),
+    transparent
+  );
+  z-index: 0;
+}
+
+.live-section * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ================================
+   TITLE
+================================ */
+
+.live-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  text-shadow: 0 0 10px rgba(0,255,170,0.4);
+}
+
+/* LIVE STATUS DOT */
+.live-dot {
+  width: 12px;
+  height: 12px;
+  background: #00ff88;
+  border-radius: 50%;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 #00ff88; }
+  70% { box-shadow: 0 0 0 14px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+/* ================================
+   CATEGORY BUTTONS
+================================ */
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0 30px;
+}
+
+.categories button {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,170,0.25);
+  color: #fff;
+
+  padding: 10px 18px;
+  border-radius: 22px;
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.categories button:hover {
+  transform: translateY(-3px);
+  background: rgba(0,255,170,0.2);
+  box-shadow: 0 0 15px rgba(0,255,170,0.45);
+}
+
+/* ACTIVE CATEGORY */
+.categories .active {
+  background: linear-gradient(90deg,#00ffaa,#00aaff);
+  color: black;
+  font-weight: 600;
+  box-shadow: 0 0 18px rgba(0,255,170,0.6);
+}
+
+/* ================================
+   LOADING TEXT
+================================ */
+
+.loading {
+  color: #00ffaa;
+  font-weight: 600;
+  margin-bottom: 15px;
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ================================
+   NEWS GRID
+================================ */
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* ================================
+   AUTO SLIDE EFFECT (OPTIONAL)
+================================ */
+
+.auto-slide {
+  animation: slideUp 10s infinite;
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-35px); }
+  100% { transform: translateY(0); }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+  .live-section {
+    padding: 30px 20px;
+  }
+
+  .live-section h2 {
+    font-size: 24px;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+}

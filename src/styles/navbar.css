@@ -1,0 +1,103 @@
+/* ===============================
+   CYBER NAVBAR
+================================ */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  padding: 18px 38px;
+
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(0,255,170,0.25);
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+}
+
+/* ===============================
+   LOGO / TITLE
+================================ */
+
+.navbar h2 {
+  font-size: 24px;
+  font-weight: 700;
+
+  background: linear-gradient(
+    90deg,
+    #00ffaa,
+    #00aaff
+  );
+
+  -webkit-background-clip: text;
+  color: transparent;
+
+  text-shadow: 0 0 10px rgba(0,255,170,0.35);
+}
+
+/* ===============================
+   LINKS
+================================ */
+
+.links {
+  display: flex;
+  align-items: center;
+}
+
+.links span {
+  margin-left: 24px;
+  cursor: pointer;
+
+  color: #e2e8f0;
+  font-weight: 500;
+
+  transition: 0.3s;
+  position: relative;
+}
+
+/* HOVER EFFECT */
+.links span:hover {
+  color: #00ffaa;
+  text-shadow: 0 0 8px rgba(0,255,170,0.6);
+}
+
+/* UNDERLINE ANIMATION */
+.links span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #00ffaa;
+  transition: 0.3s;
+}
+
+.links span:hover::after {
+  width: 100%;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .links span {
+    margin-left: 14px;
+    font-size: 14px;
+  }
+}

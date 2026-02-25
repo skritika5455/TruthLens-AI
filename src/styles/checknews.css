@@ -1,0 +1,135 @@
+/* ===============================
+   PAGE
+================================ */
+.check-page {
+  padding: 28px;
+  color: #e2e8f0;
+}
+
+/* ===============================
+   INPUT BOX (AI SCANNER)
+================================ */
+.check-box {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* TEXTAREA */
+.check-box textarea {
+  height: 140px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,255,170,0.35);
+  background: rgba(10,15,30,0.6);
+  color: #fff;
+  padding: 14px;
+  font-size: 15px;
+  resize: none;
+  outline: none;
+  backdrop-filter: blur(8px);
+  transition: 0.3s;
+}
+
+.check-box textarea:focus {
+  box-shadow: 0 0 15px rgba(0,255,170,0.4);
+  border-color: #00ffaa;
+}
+
+/* BUTTON */
+.check-box button {
+  width: 220px;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg,#00ffaa,#00aaff);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.check-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(0,255,170,0.6);
+}
+
+/* ===============================
+   RESULT CARD (AI OUTPUT)
+================================ */
+.result-card {
+  margin-top: 28px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,170,0.25);
+  padding: 22px;
+  border-radius: 14px;
+  backdrop-filter: blur(12px);
+  box-shadow:
+    0 0 20px rgba(0,255,170,.25);
+  transition: 0.3s;
+}
+
+.result-card h2 {
+  color: #00ffaa;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px rgba(0,255,170,.5);
+}
+
+.result-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+/* ===============================
+   HISTORY SECTION
+================================ */
+.history-section {
+  margin-top: 35px;
+}
+
+.history-section h2 {
+  color: #00ffaa;
+  margin-bottom: 10px;
+}
+
+/* HISTORY CARD */
+.history-card {
+  margin-top: 12px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(0,255,170,0.2);
+  padding: 14px;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.history-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 14px rgba(0,255,170,0.25);
+}
+
+/* STATUS TEXT */
+.history-card span {
+  color: #00ffaa;
+  font-size: 14px;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  border: none;
+  background: transparent;
+  color: #ff4d4d;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 10px red;
+}

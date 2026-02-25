@@ -1,0 +1,55 @@
+/* ===============================
+   LIVE CYBER ALERT TICKER
+================================ */
+
+/* MAIN WRAPPER */
+.live-ticker {
+  overflow: hidden;
+  width: 100%;
+  margin-top: 15px;
+
+  background: rgba(0,0,0,0.45);
+  border-top: 1px solid rgba(0,255,170,0.35);
+  border-bottom: 1px solid rgba(0,255,170,0.35);
+
+  padding: 10px 0;
+  position: relative;
+}
+
+/* CYBER GLOW */
+.live-ticker::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0,255,170,0.08),
+    transparent
+  );
+  pointer-events: none;
+}
+
+/* MOVING TRACK */
+.ticker-track {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: tickerMove 130s linear infinite;
+
+  color: #00ffaa;
+  font-weight: 600;
+  font-size: 15px;
+  text-shadow: 0 0 8px rgba(0,255,170,0.5);
+}
+
+/* ALERT ITEMS SPACING */
+.ticker-track span {
+  margin-right: 40px;
+}
+
+/* ANIMATION */
+@keyframes tickerMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
